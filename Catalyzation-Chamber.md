@@ -51,8 +51,8 @@ mods.thaumicwonders.CatalyzationChamber.removeByOutput(<thaumicwonders:eldritch_
 
 ### Removing All Recipes
 ```zenscript
-//mods.thaumicwonders.VoidBeacon.removeAll();
-mods.thaumicwonders.VoidBeacon.removeAll();
+//mods.thaumicwonders.CatalyzationChamber.removeAll();
+mods.thaumicwonders.CatalyzationChamber.removeAll();
 ```
 
 ---
@@ -106,6 +106,6 @@ mods.thaumicwonders.CatalyzationChamber.removeByOutput(item('thaumicwonders:eldr
 
 ### Removing All Recipes
 ```groovy
-//mods.thaumicwonders.VoidBeacon.removeAll()
-mods.thaumicwonders.VoidBeacon.removeAll()
+//mods.thaumicwonders.CatalyzationChamber.removeAll()
+mods.thaumicwonders.CatalyzationChamber.removeAll()
 ```
